@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Rosewood School of Fine Arts</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" media="screen" href="css/styles.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <div id="headerWrapper">
+        <header id="top">
+            <!-- Pixel-density aware logo -->
+            <img 
+              src="images/admiess1x.png"
+              srcset="
+                images/admiess1x.png 1x,
+                images/admiss3x.png 2x,
+                images/admiss4x.png 3x
+              "
+              alt="Rosewood School of Fine Arts Logo"
+              class="logo"
+            >
+            <h1>Rosewood School of Fine Arts</h1>
+            <a href="#navLinks" class="hamburger">&#9776;</a> <!-- Hamburger menu -->
+        </header>
+    </div><!-- end header wrapper -->
+
+    <div id="navWrapper">
+        <nav id="navLinks">
+            <a href="#top">&#10005;</a> <!--X Entity with semicolon-->
+            <ul>
+                <li><a href="#">Students</a></li>
+                <li><a class="active" href="#">Apply</a></li>
+                <li><a href="#">Academics</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Tuition</a></li>
+            </ul>
+        </nav>
+    </div> <!-- end nav wrapper -->
+
+    <div id="mainWrapper">
+        <main>
+            <h1>Apply</h1>
+
+            <form method="GET" action="thanks.html" class="myForm" autocomplete="on">
+                <h3>Contact Information</h3>
+                <label>First Name: <input type="text" name="fname" autocomplete="given-name" required
+                        title="Your first name here."></label>
+                <label>Last Name: <input type="text" name="lname" autocomplete="family-name" required
+                        title="Your last name here."></label>
+                <label>Email:<input type="email" name="email" autocomplete="email" required
+                        title="Your email please!"></label>
+                <label>Phone Number: <input type="tel" name="phone" autocomplete="tel" required
+                        title="Your phone number here."></label>
+                <label>Address: <input type="text" name="address" autocomplete="street-address" required
+                            title="Your address here."></label>
+
+                <h3>Communication Preferences</h3>
+                <label><input type="radio" name="contact-method" value="call"><span>Call</span></label>
+                <label><input type="radio" name="contact-method" value="text"><span>Text</span></label>
+                <label><input type="radio" name="contact-method" value="email"><span>Email</span></label>
+                <label><input type="radio" name="contact-method" value="mail"><span>Mail</span></label>
+
+                <h3>Previous Education</h3>
+                <label>
+                    <select name="previous-school" required>
+                        <option value="">Select Your Previous School</option>
+                        <option value="high-school">High School</option>
+                        <option value="community-college">Community College</option>
+                        <option value="art-academy">Art Academy / Art Institute</option>
+                        <option value="technical-school">Technical School</option>
+                        <option value="vocational-school">Vocational School</option>
+                        <option value="four-year-college">4-Year University</option>
+                        <option value="international-school">International School</option>
+                        <option value="homeschool">Homeschool</option>
+                        <option value="ged">GED Program</option>
+                        <option value="other">Other</option>
+                    </select>
+                </label>
+
+                <h3>Education Completed</h3>
+                <label><input type="checkbox" name="edu"><span>High School Diploma</span></label>
+                <label><input type="checkbox" name="edu"><span>GED</span></label>
+                <label><input type="checkbox" name="edu"><span>Some College (No Degree)</span></label>
+                <label><input type="checkbox" name="edu"><span>Associate Degree</span></label>
+                <label><input type="checkbox" name="edu"><span>Bachelor's Degree</span></label>
+                <label><input type="checkbox" name="edu"><span>Master's Degree</span></label>
+                <label><input type="checkbox" name="edu"><span>Doctorate / PhD</span></label>
+                <label><input type="checkbox" name="edu"><span>Technical Certificate</span></label>
+                <label><input type="checkbox" name="edu"><span>Vocational Training</span></label>
+                <label><input type="checkbox" name="edu"><span>Art School Certificate</span></label>
+                <label><input type="checkbox" name="edu"><span>Other</span></label>
+
+                <h3>Account Information</h3>
+                <label>Username (5-10 letters)
+                    <input type="text" name="username" required pattern="[A-Za-z]{5,10}"
+                        title="Username must be 5-10 letters (uppercase or lowercase).">
+                </label>
+                <label>Password (6 or more characters)
+                    <input type="password" name="password" required minlength="6"
+                        title="Password must be at least 6 characters long.">
+                </label>
+
+                <input id="submit" type="submit" value="Create Account">
+            </form>
+        </main>
+    </div><!-- end main wrapper -->
+
+    <div id="footerWrapper">
+        <footer>
+            <p class="legal">&copy; <span id="year">x</span> &bull; Abbi Hales</p>
+        </footer>
+    </div> <!-- end footer wrapper -->
+
+    <script src="js/scripts.js" type="module"></script>
+</body>
+
+</html>

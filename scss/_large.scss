@@ -1,0 +1,54 @@
+/* --------------------------- LAYOUT --------------------------- */
+header,
+nav,
+main {
+  max-width: 960px;
+  margin: auto;
+}
+
+/* --------------------------- NAVIGATION STUFF GOES HERE --------------------------- */
+@media only screen and (min-width: 768px) {
+  /* Hide hamburger button on large screens */
+  #top > a {
+    display: none;
+  }
+
+  /* Show the navigation wrapper on large screens */
+  div #navWrapper {
+    display: block;
+    background-color: #a2b3c5; // Light blue-gray background
+  }
+
+  /* Reset navLinks for large screen display */
+  #navLinks {
+    position: static;
+    width: auto;
+    height: auto;
+    background: transparent;
+    transform: none;
+    display: block;
+    z-index: auto;
+  }
+
+  /* Hide close button on large screens */
+  #navLinks > a {
+    display: none;
+  }
+
+  /* Horizontal menu layout */
+  #navWrapper nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #navWrapper nav li a {
+    display: block;
+    padding: 1rem 1.5rem;
+    color: black; // Black text
+  }
+
+  #navWrapper nav li.active a {
+    color: $pColor;
+  }
+}

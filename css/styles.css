@@ -1,0 +1,853 @@
+/* --------------------------- MAIN STYLESHEET --------------------------- */
+/* Import base resets and variables */
+/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
+/* Document
+   ========================================================================== */
+/**
+ * 1. Correct the line height in all browsers.
+ * 2. Prevent adjustments of font size after orientation changes in iOS.
+ */
+html {
+  line-height: 1.15; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+}
+
+/* Sections
+   ========================================================================== */
+/**
+ * Remove the margin in all browsers.
+ */
+body {
+  margin: 0;
+}
+
+/**
+ * Render the `main` element consistently in IE.
+ */
+main {
+  display: block;
+}
+
+/**
+ * Correct the font size and margin on `h1` elements within `section` and
+ * `article` contexts in Chrome, Firefox, and Safari.
+ */
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+/* Grouping content
+   ========================================================================== */
+/**
+ * 1. Add the correct box sizing in Firefox.
+ * 2. Show the overflow in Edge and IE.
+ */
+hr {
+  box-sizing: content-box; /* 1 */
+  height: 0; /* 1 */
+  overflow: visible; /* 2 */
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+pre {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/* Text-level semantics
+   ========================================================================== */
+/**
+ * Remove the gray background on active links in IE 10.
+ */
+a {
+  background-color: transparent;
+}
+
+/**
+ * 1. Remove the bottom border in Chrome 57-
+ * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
+ */
+abbr[title] {
+  border-bottom: none; /* 1 */
+  text-decoration: underline; /* 2 */
+  text-decoration: underline dotted; /* 2 */
+}
+
+/**
+ * Add the correct font weight in Chrome, Edge, and Safari.
+ */
+b,
+strong {
+  font-weight: bolder;
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+code,
+kbd,
+samp {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/**
+ * Add the correct font size in all browsers.
+ */
+small {
+  font-size: 80%;
+}
+
+/**
+ * Prevent `sub` and `sup` elements from affecting the line height in
+ * all browsers.
+ */
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/* Embedded content
+   ========================================================================== */
+/**
+ * Remove the border on images inside links in IE 10.
+ */
+img {
+  border-style: none;
+}
+
+/* Forms
+   ========================================================================== */
+/**
+ * 1. Change the font styles in all browsers.
+ * 2. Remove the margin in Firefox and Safari.
+ */
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  line-height: 1.15; /* 1 */
+  margin: 0; /* 2 */
+}
+
+/**
+ * Show the overflow in IE.
+ * 1. Show the overflow in Edge.
+ */
+button,
+input { /* 1 */
+  overflow: visible;
+}
+
+/**
+ * Remove the inheritance of text transform in Edge, Firefox, and IE.
+ * 1. Remove the inheritance of text transform in Firefox.
+ */
+button,
+select { /* 1 */
+  text-transform: none;
+}
+
+/**
+ * Correct the inability to style clickable types in iOS and Safari.
+ */
+/**
+ * Remove the inner border and padding in Firefox.
+ */
+button::-moz-focus-inner,
+[type=button]::-moz-focus-inner,
+[type=reset]::-moz-focus-inner,
+[type=submit]::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+
+/**
+ * Restore the focus styles unset by the previous rule.
+ */
+button:-moz-focusring,
+[type=button]:-moz-focusring,
+[type=reset]:-moz-focusring,
+[type=submit]:-moz-focusring {
+  outline: 1px dotted ButtonText;
+}
+
+/**
+ * Correct the padding in Firefox.
+ */
+fieldset {
+  padding: 0.35em 0.75em 0.625em;
+}
+
+/**
+ * 1. Correct the text wrapping in Edge and IE.
+ * 2. Correct the color inheritance from `fieldset` elements in IE.
+ * 3. Remove the padding so developers are not caught out when they zero out
+ *    `fieldset` elements in all browsers.
+ */
+legend {
+  box-sizing: border-box; /* 1 */
+  color: inherit; /* 2 */
+  display: table; /* 1 */
+  max-width: 100%; /* 1 */
+  padding: 0; /* 3 */
+  white-space: normal; /* 1 */
+}
+
+/**
+ * Add the correct vertical alignment in Chrome, Firefox, and Opera.
+ */
+progress {
+  vertical-align: baseline;
+}
+
+/**
+ * Remove the default vertical scrollbar in IE 10+.
+ */
+textarea {
+  overflow: auto;
+}
+
+/**
+ * 1. Add the correct box sizing in IE 10.
+ * 2. Remove the padding in IE 10.
+ */
+[type=checkbox],
+[type=radio] {
+  box-sizing: border-box; /* 1 */
+  padding: 0; /* 2 */
+}
+
+/**
+ * Correct the cursor style of increment and decrement buttons in Chrome.
+ */
+[type=number]::-webkit-inner-spin-button,
+[type=number]::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/**
+ * 1. Correct the odd appearance in Chrome and Safari.
+ * 2. Correct the outline style in Safari.
+ */
+[type=search] {
+  outline-offset: -2px; /* 2 */
+}
+
+/**
+ * Remove the inner padding in Chrome and Safari on macOS.
+ */
+[type=search]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/**
+ * 1. Correct the inability to style clickable types in iOS and Safari.
+ * 2. Change font properties to `inherit` in Safari.
+ */
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/* Interactive
+   ========================================================================== */
+/*
+ * Add the correct display in Edge, IE 10+, and Firefox.
+ */
+details {
+  display: block;
+}
+
+/*
+ * Add the correct display in all browsers.
+ */
+summary {
+  display: list-item;
+}
+
+/* Misc
+   ========================================================================== */
+/**
+ * Add the correct display in IE 10+.
+ */
+template {
+  display: none;
+}
+
+/**
+ * Add the correct display in IE 10.
+ */
+[hidden] {
+  display: none;
+}
+
+/* --------------------------- COLOR VARIABLES --------------------------- */
+/* --------------------------- TYPOGRAPHY --------------------------- */
+/* --------------------------- SPACING --------------------------- */
+/* Import small (default) styles */
+/* Prevent adjustments of font size after orientation changes in IE on Windows Phone and in iOS. */
+html {
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+}
+
+/* Apply a natural box layout model to all elements */
+* {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/* --------------------------- BODY --------------------------- */
+body {
+  font-family: "Spline Sans", sans-serif;
+  font-weight: 300;
+  min-width: 320px;
+  display: grid;
+}
+
+/* --------------------------- HEADER --------------------------- */
+/* --------------------------- HEADER --------------------------- */
+#headerWrapper {
+  border-bottom: 1px solid #34495e;
+  background-color: #2c3e50;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 10px;
+  gap: 1rem;
+}
+header .logo {
+  width: 90px;
+  height: auto;
+  flex-shrink: 0;
+}
+@media (max-width: 1024px) {
+  header .logo {
+    width: 70px;
+  }
+}
+@media (max-width: 768px) {
+  header .logo {
+    width: 50px;
+  }
+}
+@media (max-width: 480px) {
+  header .logo {
+    width: 40px;
+  }
+}
+header h1 {
+  color: white;
+  font-size: 1.5rem;
+  margin: 0;
+  flex-grow: 1;
+}
+@media (max-width: 1024px) {
+  header h1 {
+    font-size: 1.3rem;
+  }
+}
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.2rem;
+  }
+}
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1rem;
+  }
+}
+header .hamburger {
+  font-size: 2rem;
+  text-decoration: none;
+  color: white;
+  display: none;
+}
+@media (max-width: 767px) {
+  header .hamburger {
+    display: block;
+  }
+}
+
+/* --------------------------- NAVIGATION --------------------------- */
+#navWrapper {
+  background-color: white;
+  /* Desktop view - horizontal menu */
+  /* Mobile view - full screen overlay */
+}
+@media (min-width: 768px) {
+  #navWrapper {
+    display: block;
+  }
+  #navWrapper nav#navLinks {
+    position: static;
+    transform: none;
+    width: auto;
+    height: auto;
+  }
+  #navWrapper nav#navLinks > a {
+    display: none;
+  }
+  #navWrapper nav#navLinks ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  #navWrapper nav#navLinks ul li a {
+    display: block;
+    padding: 1rem 1.5rem;
+    text-decoration: none;
+    color: black;
+    border-bottom: none;
+  }
+  #navWrapper nav#navLinks ul li a.active {
+    color: black;
+  }
+}
+@media (max-width: 767px) {
+  #navWrapper nav#navLinks {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: white;
+    z-index: 1000;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+  }
+  #navWrapper nav#navLinks:target {
+    transform: translateX(0);
+  }
+  #navWrapper nav#navLinks > a {
+    display: block;
+    text-align: right;
+    font-size: 2.5rem;
+    padding: 1rem 2rem;
+    color: black;
+    text-decoration: none;
+  }
+  #navWrapper nav#navLinks ul {
+    display: block;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  #navWrapper nav#navLinks ul li {
+    width: 100%;
+  }
+  #navWrapper nav#navLinks ul li a {
+    display: block;
+    padding: 1.5rem 2rem;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    color: black;
+    text-decoration: none;
+    font-size: 1.2rem;
+  }
+  #navWrapper nav#navLinks ul li a.active {
+    color: black;
+  }
+}
+
+/* Prevent body scroll when mobile menu is open */
+body:has(#navLinks:target) {
+  overflow: hidden;
+}
+
+/* --------------------------- HAMBURGER MENU --------------------------- */
+/* Hamburger button hidden by default (shows on small screens) */
+#top > a {
+  display: none;
+}
+
+/* Full-screen nav for small screens */
+#navLinks {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100vw;
+  height: 100vh;
+  background: white;
+  transform: translateX(100%);
+  transition: none;
+  z-index: 1000;
+  display: none;
+}
+
+/* Shows menu instantly */
+#navLinks:target {
+  transform: translateX(0);
+  display: block;
+}
+
+/* Prevent background scroll when menu is open */
+body:has(#navLinks:target) {
+  overflow: hidden;
+}
+
+/* Close button styling - THE X */
+#navLinks > a {
+  display: block;
+  text-align: right;
+  font-size: 2rem;
+  padding: 1rem;
+  color: black;
+  text-decoration: none;
+}
+
+/* Mobile hamburger menu - VERTICAL LIST */
+#navLinks nav ul {
+  display: block;
+}
+
+#navLinks nav li {
+  width: 100%;
+}
+
+#navLinks nav li a {
+  display: block;
+  color: black;
+  padding: 1.5rem 2vw;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+/* --------------------------- SMALL SCREEN ADJUSTMENTS --------------------------- */
+@media only screen and (max-width: 767px) {
+  /* Show hamburger button on small screens */
+  #top > a {
+    display: block;
+  }
+  /* Hide the regular navigation wrapper on small screens */
+  div #navWrapper {
+    display: none;
+  }
+}
+/* --------------------------- LARGE SCREEN NAVIGATION --------------------------- */
+@media only screen and (min-width: 768px) {
+  /* Hide hamburger button on large screens */
+  #top > a {
+    display: none;
+  }
+  /* Show the navigation wrapper on large screens */
+  div #navWrapper {
+    display: block;
+  }
+  /* Larger header for big screens */
+  header img {
+    width: 90px;
+  }
+  header h1 {
+    font-size: 1.5rem;
+  }
+  /* Reset navLinks for large screen display */
+  #navLinks {
+    position: static;
+    width: auto;
+    height: auto;
+    background: transparent;
+    transform: none;
+    display: block;
+    z-index: auto;
+  }
+  /* Hide close button on large screens */
+  #navLinks > a {
+    display: none;
+  }
+  /* Horizontal menu layout FOR LARGE SCREENS ONLY */
+  #navWrapper nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  #navWrapper nav li a {
+    display: block;
+    padding: 1rem 1.5rem;
+    color: black;
+  }
+  #navWrapper nav li.active a {
+    color: black;
+  }
+}
+/* --------------------------- MAIN --------------------------- */
+main {
+  background-color: rgb(247, 247, 247);
+}
+main h1 {
+  padding: 1rem 10px 0.5rem 10px;
+  font-size: 1.5rem;
+  color: black;
+  font-weight: 500;
+}
+main p {
+  padding: 0.5rem 10px;
+  line-height: 150%;
+}
+
+/* --------------------------- FORM --------------------------- */
+form.myForm {
+  margin: 1rem 10px;
+}
+form.myForm label {
+  display: block;
+  font-size: 1rem;
+  color: black;
+  padding-top: 0.5rem;
+}
+form.myForm label span {
+  margin-left: 0.5rem;
+}
+form.myForm h3 {
+  font-size: 1.2rem;
+  color: black;
+  margin: 1.5rem 0 0.2rem 0;
+  padding-top: 0.7rem;
+  border-bottom: 1px solid black;
+}
+form.myForm input[type=text],
+form.myForm input[type=tel],
+form.myForm input[type=number],
+form.myForm input[type=email],
+form.myForm input[type=password],
+form.myForm select {
+  color: black;
+  display: block;
+  margin: 0.1rem 0 1rem 0;
+  border: 1px solid black;
+  border-radius: 10px;
+  font-size: 1rem;
+  width: 250px;
+  padding: 0.5rem 10px;
+}
+form.myForm #submit {
+  border: none;
+  background-color: #34495e;
+  color: white;
+  border-radius: 1.5rem;
+  margin: 2rem 0;
+  width: 250px;
+  font-size: 1rem;
+  -webkit-appearance: none;
+  appearance: none;
+  padding: 1rem 0;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+form.myForm #submit:hover {
+  background-color: rgb(33.8356164384, 47.5, 61.1643835616);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* --------------------------- FOOTER --------------------------- */
+#footerWrapper {
+  color: black;
+  background-color: #a2b3c5;
+}
+
+footer {
+  font-size: 1rem;
+  padding: 1rem 10px;
+  text-align: center;
+  line-height: 150%;
+}
+
+/* ========================================== */
+/* VISUAL INDICATORS FOR FORM VALIDATION */
+/* ========================================== */
+/* Valid field - green border and checkmark */
+input.valid,
+select.valid {
+  border: 2px solid #28a745 !important;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2328a745" viewBox="0 0 16 16"><path d="M13.854 3.646a.5.5 0 0 1 0 .708l-7 7a.5.5 0 0 1-.708 0l-3.5-3.5a.5.5 0 1 1 .708-.708L6.5 10.293l6.646-6.647a.5.5 0 0 1 .708 0z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 20px;
+  padding-right: 40px;
+}
+
+/* Invalid field - red border and X */
+input.invalid,
+select.invalid {
+  border: 2px solid #dc3545 !important;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23dc3545" viewBox="0 0 16 16"><path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 20px;
+  padding-right: 40px;
+}
+
+/* Required indicator (red asterisk) */
+.required-indicator {
+  color: #dc3545;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Radio button validation */
+label.valid {
+  color: #28a745;
+  font-weight: bold;
+}
+
+label.invalid {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+/* Add slight highlight to valid radio/checkbox labels */
+label.valid input[type=radio],
+label.valid input[type=checkbox] {
+  accent-color: #28a745;
+}
+
+label.invalid input[type=radio],
+label.invalid input[type=checkbox] {
+  accent-color: #dc3545;
+}
+
+/* --------------------------- MEDIA QUERIES --------------------------- */
+/* 35em = 560px (based on 16px base font size) */
+@media only screen and (min-width: 35rem) {
+  /* --------------------------- NAVIGATION STUFF GOES HERE --------------------------- */
+  body {
+    display: block;
+  }
+  #top a,
+  #navLinks > a {
+    display: none;
+  }
+  nav {
+    height: auto;
+  }
+  nav ul {
+    display: flex;
+  }
+  nav li a {
+    border: none;
+  }
+  nav li a:hover {
+    background-color: #eee;
+  }
+  header img {
+    width: 350px;
+    height: auto;
+  }
+}
+/* 64em = 1024px (based on 16px base font size) */
+@media only screen and (min-width: 64rem) {
+  /* --------------------------- LAYOUT --------------------------- */
+  header,
+  nav,
+  main {
+    max-width: 960px;
+    margin: auto;
+  }
+  /* --------------------------- NAVIGATION STUFF GOES HERE --------------------------- */
+}
+@media only screen and (min-width: 64rem) and (min-width: 768px) {
+  /* Hide hamburger button on large screens */
+  #top > a {
+    display: none;
+  }
+  /* Show the navigation wrapper on large screens */
+  div #navWrapper {
+    display: block;
+    background-color: #a2b3c5;
+  }
+  /* Reset navLinks for large screen display */
+  #navLinks {
+    position: static;
+    width: auto;
+    height: auto;
+    background: transparent;
+    transform: none;
+    display: block;
+    z-index: auto;
+  }
+  /* Hide close button on large screens */
+  #navLinks > a {
+    display: none;
+  }
+  /* Horizontal menu layout */
+  #navWrapper nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  #navWrapper nav li a {
+    display: block;
+    padding: 1rem 1.5rem;
+    color: black;
+  }
+  #navWrapper nav li.active a {
+    color: black;
+  }
+}
+@media only screen and (min-width: 35rem) {
+  #navLinks {
+    transform: none;
+    position: static;
+    height: auto;
+    width: auto;
+  }
+}
+/* --------------------------- THANK YOU PAGE --------------------------- */
+.thank-you-message {
+  text-align: center;
+  max-width: 700px;
+  margin: 3rem auto;
+  padding: 2rem 10px;
+}
+.thank-you-message h1 {
+  color: #34495e;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+.thank-you-message p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+  color: black;
+}
+.thank-you-message .back-button {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 1rem 2rem;
+  background-color: #34495e;
+  color: white;
+  text-decoration: none;
+  border-radius: 1.5rem;
+  font-size: 1.1rem;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+.thank-you-message .back-button:hover {
+  background-color: rgb(33.8356164384, 47.5, 61.1643835616);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
